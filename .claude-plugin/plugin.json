@@ -1,6 +1,6 @@
 {
   "name": "crela",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Publish your Windows and Linux apps and games on Crela from Claude Code: precheck the build, fix what the submit gate finds, submit, follow the security review and design the product page.",
   "author": { "name": "Crela", "url": "https://crela.io/developer?ref=plugin-claude" },
   "homepage": "https://crela.io/developer?ref=plugin-claude#submit-with-agent",

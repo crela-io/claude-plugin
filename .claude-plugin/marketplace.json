@@ -7,7 +7,7 @@
       "name": "crela",
       "source": "./",
       "description": "Publish your Windows and Linux apps and games on Crela: precheck, submit, follow the security review and design the product page.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "category": "deployment"
     }
   ]
