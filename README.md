@@ -18,7 +18,7 @@ Already using the Crela connector from claude.ai? Then Claude Code uses that con
 one in the plugin, and the skills work the same way. Run `/mcp` to see it and to sign in.
 
 To check, submit or update a build, or to upload screenshots and clips from disk, run
-`/crela:setup-local` once. It starts `npx -y @crela/mcp setup`, which creates an API key in the
+`/crela:setup-local` once. It starts `npx -y @crela/mcp@1.19.0 setup`, which creates an API key in the
 browser and adds the local server to Claude Code.
 
 ## Skills
@@ -31,7 +31,23 @@ browser and adds the local server to Claude Code.
 | `/crela:listing` | Text, price, product page, cover, screenshots, logo and clip |
 | `/crela:setup-local` | Set up the local server for everything that reads files from disk |
 
-You can also just ask, for example "publish this game on Crela".
+## Examples
+
+- "Publish this game on Crela. The Windows build is in dist/."
+- "Why was my last build rejected on Crela? Fix what the report lists."
+- "Release version 1.4 of my app on Crela with short release notes."
+
+## What it connects to
+
+- The plugin connects only to the hosted Crela server at `https://crela.io/mcp`. It has no hooks and
+  runs nothing in the background.
+- `/crela:setup-local` is the only step that installs something: the npm package `@crela/mcp`. It runs
+  when you ask for it, and the API key it creates is stored in your Claude Code configuration.
+- Builds, screenshots and listing texts go to Crela when you precheck, check, submit or edit a listing.
+
+Privacy policy: https://crela.io/privacy?ref=plugin-claude
+
+Questions or problems: contact@crela.io
 
 ## Links
 

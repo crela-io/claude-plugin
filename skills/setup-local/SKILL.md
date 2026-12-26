@@ -20,7 +20,7 @@ a build, to upload screenshots, a logo or a preview clip, and to take a screensh
 2. Run this command in the terminal and wait until it finishes:
 
    ```
-   npx -y @crela/mcp setup
+   npx -y @crela/mcp@1.19.0 setup
    ```
 
    It creates the key, registers the server as `crela` for the current user with
